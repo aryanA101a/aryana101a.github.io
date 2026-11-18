@@ -159,10 +159,10 @@
     ]
     #html.elem("body")[
       #html.elem("nav", attrs: (class: "resume-variants", "aria-label": "Other resume version"))[
-        #if variant == "backend" {
+        #if variant == "infrastructure" {
           _html-link("../", "View systems-focused resume →")
         } else {
-          _html-link("backend/", "View backend-focused resume →")
+          _html-link("infrastructure/", "View infrastructure-focused resume →")
         }
       ]
       #html.elem("main", attrs: (class: "resume"))[

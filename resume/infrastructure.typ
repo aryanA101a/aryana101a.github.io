@@ -4,20 +4,20 @@
 
 #show: resume.with(
   author: "Aryan Arora",
-  role: "Software Engineer | Backend & Systems",
+  role: "Software Engineer — Systems & Infrastructure",
   font: "Libertinus Serif",
   phone: phone-number,
   email: "aryanarora.w1@gmail.com",
   personal-site: "aryanarora.de",
   github: "github.com/aryanA101a",
   linkedin: "linkedin.com/in/aryanar0ra",
-  pdf-file: "Aryan_Arora_Backend_Resume.pdf",
-  variant: "backend",
+  pdf-file: "Aryan_Arora_Infrastructure_Resume.pdf",
+  variant: "infrastructure",
 )
 
 == Profile
 
-Software engineer focused on backend systems, networking, Linux, and performance.
+Software engineer focused on Linux, networking, virtualization, and systems tooling.
 
 == Experience
 
@@ -77,9 +77,7 @@ Software engineer focused on backend systems, networking, Linux, and performance
 
 *Languages:* Go, Python, C
 #linebreak()
-*Backend & Networking:* Authentication, IAM, storage, API design, HTTP/HTTPS, sockets
-#linebreak()
-*Systems & Tools:* Linux, PostgreSQL, Docker, Git, Make, GDB, LLDB, QEMU
+*Systems & Tools:* Linux, PostgreSQL, AWS, Docker, Git, Make, GDB, LLDB, QEMU
 
 == Education
 

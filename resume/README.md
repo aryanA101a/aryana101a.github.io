@@ -70,28 +70,29 @@ make check        # project sanity checks
 make clean        # remove generated output and downloaded tools
 ```
 
-## Backend-focused resume
+## Infrastructure-focused resume
 
-`backend.typ` is a secondary resume for backend and product engineering roles.
-It emphasizes authentication, IAM, storage, networking, Go, and performance work.
+`infrastructure.typ` is a secondary resume for platform and infrastructure engineering roles.
+It emphasizes Linux, networking, virtualization, and systems tooling.
 The original systems resume remains in `resume.typ`.
 
 ```sh
-make backend             # Build the secondary HTML and PDF
-make backend-serve       # Build both versions + serve on port 8000
-PHONE_NUMBER="(+91) 1234567890" make backend
+make infrastructure             # Build the secondary HTML and PDF
+make infrastructure-serve       # Build both versions + serve on port 8000
+PHONE_NUMBER="(+91) 1234567890" make infrastructure
 ```
 
-Outputs are `dist/backend/index.html` and
-`dist/backend/Aryan_Arora_Backend_Resume.pdf`. The phone number is included only
+Outputs are `dist/infrastructure/index.html` and
+`dist/infrastructure/Aryan_Arora_Infrastructure_Resume.pdf`. The phone number is included only
 in the PDF. Both versions share the template and HTML styles; the secondary
 version has its own PDF download link.
 
 The default `site` and `cloudflare` targets build both versions. The HTML pages
 include a text link to the other version at the top-left of the page, with a
 separate PDF download for each.
-The systems version is available at `/` and the backend version at `/backend/`
-(locally, `http://localhost:8000/backend/`).
+The systems version is available at `/` and the infrastructure version at `/infrastructure/`
+(locally, `http://localhost:8000/infrastructure/`). Cloudflare redirects the old
+`/backend/` page and PDF URLs to their new locations using `_redirects`.
 
 ## Theme
 

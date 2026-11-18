@@ -11,14 +11,15 @@ DIST := dist
 PDF := $(DIST)/Aryan_Arora_Resume.pdf
 HTML := $(DIST)/index.html
 HEADERS := $(DIST)/_headers
-BACKEND_SRC := backend.typ
-BACKEND_DIST := $(DIST)/backend
-BACKEND_PDF := $(BACKEND_DIST)/Aryan_Arora_Backend_Resume.pdf
-BACKEND_HTML := $(BACKEND_DIST)/index.html
+REDIRECTS := $(DIST)/_redirects
+INFRA_SRC := infrastructure.typ
+INFRA_DIST := $(DIST)/infrastructure
+INFRA_PDF := $(INFRA_DIST)/Aryan_Arora_Infrastructure_Resume.pdf
+INFRA_HTML := $(INFRA_DIST)/index.html
 
 .PHONY: all site pdf html tools serve clean check cloudflare
 .PHONY: FORCE
-.PHONY: backend backend-pdf backend-html backend-serve
+.PHONY: infrastructure infrastructure-pdf infrastructure-html infrastructure-serve
 
 all: site
 
@@ -26,24 +27,24 @@ all: site
 cloudflare: site
 
 # Build both resume variants for local previews and deployment.
-site: pdf html backend
+site: pdf html infrastructure
 
 # The systems resume remains at the site root.
-backend: backend-pdf backend-html
+infrastructure: infrastructure-pdf infrastructure-html
 
-backend-pdf: tools $(BACKEND_PDF)
+infrastructure-pdf: tools $(INFRA_PDF)
 
-$(BACKEND_PDF): FORCE $(BACKEND_SRC) $(TEMPLATE) $(STYLE)
-	@mkdir -p $(BACKEND_DIST)
-	$(TYPST) compile --input "phone=$$PHONE_NUMBER" --format pdf $(BACKEND_SRC) $(BACKEND_PDF)
+$(INFRA_PDF): FORCE $(INFRA_SRC) $(TEMPLATE) $(STYLE)
+	@mkdir -p $(INFRA_DIST)
+	$(TYPST) compile --input "phone=$$PHONE_NUMBER" --format pdf $(INFRA_SRC) $(INFRA_PDF)
 
-backend-html: tools $(BACKEND_HTML)
+infrastructure-html: tools $(INFRA_HTML)
 
-$(BACKEND_HTML): FORCE $(BACKEND_SRC) $(TEMPLATE) $(STYLE)
-	@mkdir -p $(BACKEND_DIST)
-	$(TYPST) compile --input "phone=$$PHONE_NUMBER" --features html --format html $(BACKEND_SRC) $(BACKEND_HTML)
+$(INFRA_HTML): FORCE $(INFRA_SRC) $(TEMPLATE) $(STYLE)
+	@mkdir -p $(INFRA_DIST)
+	$(TYPST) compile --input "phone=$$PHONE_NUMBER" --features html --format html $(INFRA_SRC) $(INFRA_HTML)
 
-backend-serve: site
+infrastructure-serve: site
 	$(PYTHON) -m http.server 8000 --directory $(DIST)
 
 tools:
@@ -60,7 +61,7 @@ $(PDF): FORCE $(SRC) $(TEMPLATE) $(STYLE)
 	@mkdir -p $(DIST)
 	$(TYPST) compile --input "phone=$$PHONE_NUMBER" --format pdf $(SRC) $(PDF)
 
-html: tools $(HTML) $(HEADERS)
+html: tools $(HTML) $(HEADERS) $(REDIRECTS)
 
 $(HTML): FORCE $(SRC) $(TEMPLATE) $(STYLE)
 	@mkdir -p $(DIST)
@@ -69,6 +70,10 @@ $(HTML): FORCE $(SRC) $(TEMPLATE) $(STYLE)
 $(HEADERS): _headers
 	@mkdir -p $(DIST)
 	cp _headers $(HEADERS)
+
+$(REDIRECTS): _redirects
+	@mkdir -p $(DIST)
+	cp _redirects $(REDIRECTS)
 
 FORCE:
 
