@@ -15,7 +15,7 @@
 
 == Profile
 
-Systems software engineer focused on low-level software across bootloaders, kernel, OS interfaces, performance, and systems tooling.
+Systems software engineer focused on kernels, bootloaders, and compilers, with experience in OS interfaces, low-level optimization, and systems tooling.
 
 == Experience
 
@@ -50,7 +50,7 @@ Systems software engineer focused on low-level software across bootloaders, kern
 == Open Source
 
 - *LLVM* - IR optimizations to eliminate a #link("https://github.com/llvm/llvm-project/pull/248521")[masked unsigned remainder] and a #link("https://github.com/llvm/llvm-project/pull/249336")[redundant `select` comparison]. Validated both with Alive2.
-- #link("https://github.com/Rust-GCC/gccrs/pull/5098/changes/938ea49902e2233d7588fe507849e9bf31817cbf")[*GCC Rust (gccrs)*] - Enum discriminant bounds checks and overflow test.
+- #link("https://github.com/Rust-GCC/gccrs/commit/41311dc11fd983960aa9be1e81ed903f90d9e094")[*GCC Rust (gccrs)*] - Enum discriminant bounds checks and overflow test.
 - #link("https://github.com/torvalds/linux/commit/f89a03c1e1db40791665512cf0262fcae6f52560")[*Linux kernel*] - Fixed an IEEE 802.15.4 scan teardown race.
 
 #link("https://aryanarora.de/opensource-contributions/")[All contributions]
