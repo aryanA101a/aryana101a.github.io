@@ -69,8 +69,9 @@ Software engineer focused on Linux, networking, virtualization, and systems tool
 
 == Open Source
 
-- #link("https://github.com/openzim/libzim/pull/861")[*libzim*]: Made checksum verification about 2.6× faster in benchmarks.
+- #link("https://github.com/torvalds/linux/commit/f89a03c1e1db40791665512cf0262fcae6f52560")[*Linux kernel*] - Fixed an IEEE 802.15.4 scan teardown race. Merged into mainline.
 - #link("https://github.com/kiwix/libkiwix/pull/1074")[*libkiwix*]: Added IPv6 support to the HTTP daemon.
+- #link("https://github.com/openzim/libzim/pull/861")[*libzim*]: Made checksum verification about 2.6× faster in benchmarks.
 - #link("https://github.com/MariaDB/server/pull/3841")[*MariaDB*]: Fixed mixed-case option names being rejected by `my_getopt`.
 
 == Skills

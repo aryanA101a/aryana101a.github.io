@@ -49,8 +49,9 @@ Systems software engineer focused on low-level software across bootloaders, kern
 
 == Open Source
 
-- #link("https://github.com/openzim/libzim/pull/861")[*libzim*]: Made checksum verification about 2.6× faster in benchmarks.
-- #link("https://github.com/kiwix/libkiwix/pull/1074")[*libkiwix*]: Added IPv6 support to the HTTP daemon.
+- *LLVM* - IR optimizations to eliminate a #link("https://github.com/llvm/llvm-project/pull/248521")[masked unsigned remainder] and a #link("https://github.com/llvm/llvm-project/pull/249336")[redundant `select` comparison]. Validated both with Alive2.
+- #link("https://github.com/Rust-GCC/gccrs/pull/5098/changes/938ea49902e2233d7588fe507849e9bf31817cbf")[*GCC Rust (gccrs)*] - Enum discriminant bounds checks and overflow test.
+- #link("https://github.com/torvalds/linux/commit/f89a03c1e1db40791665512cf0262fcae6f52560")[*Linux kernel*] - Fixed an IEEE 802.15.4 scan teardown race.
 
 #link("https://aryanarora.de/opensource-contributions/")[All contributions]
 
@@ -91,6 +92,6 @@ Systems software engineer focused on low-level software across bootloaders, kern
 
 == Skills
 
-*Languages:* C, Assembly, Go, Python, SystemVerilog
+*Languages:* C, C++, Rust, Assembly, Go, Python, SystemVerilog
 #linebreak()
-*Systems & Tooling:* Linux, Networking, Bootloaders, QEMU, Git, Make, GDB, LLDB, Docker
+*Systems & Tooling:* Linux, Networking, Bootloaders, LLVM, Compilers, QEMU, Git, Make, GDB, LLDB, Docker
