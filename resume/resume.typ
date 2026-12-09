@@ -72,7 +72,7 @@ Systems software engineer focused on kernels, bootloaders, and compilers, with e
   role: "Go",
   url: "github.com/aryanA101a/lulu",
 )
-- Implemented an LC-3 virtual machine in Go with instruction decoding, registers,and memory-mapped I/O.
+- Implemented an LC-3 virtual machine in Go with instruction decoding, registers, and memory-mapped I/O.
 - Implemented TRAP routines for system calls and terminal I/O.
 
 #project(
