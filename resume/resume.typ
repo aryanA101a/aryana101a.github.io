@@ -39,6 +39,7 @@ Systems software engineer focused on kernels, bootloaders, and compilers, with e
 - Designed Redux state orchestration connecting application flows with the Three.js runtime.
 - Developed a pipeline for generating synthetic Gaussian splats of indoor scenes.
 
+/*
 #work(
   title: "Android Developer Intern",
   company: "Degpeg",
@@ -46,6 +47,7 @@ Systems software engineer focused on kernels, bootloaders, and compilers, with e
   dates: dates-helper(start-date: "Jun 2021", end-date: "Aug 2021"),
 )
 - Extended the Android video-streaming pipeline to handle multiple simultaneous RTMP live streams and dynamic graphics overlays during broadcasts.
+*/
 
 == Open Source
 
